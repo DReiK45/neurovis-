@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nn-lab"
+version = "1.0.0"
+description = "Нейросеть с нуля на numpy: MLP, backpropagation, SGD и Adam, обучение на рукописных цифрах"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+
+[tool.setuptools]
+packages = ["nn_lab"]
+
+[tool.setuptools.package-data]
+nn_lab = ["data/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
